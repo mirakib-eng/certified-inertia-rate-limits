@@ -1,0 +1,17 @@
+# MATLAB / Simulink generated files
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mex*
+*.log
+results/*/logs/
+results/paper/
+
+# Python
+__pycache__/
+*.pyc
+
+# Solver licences and local files (never commit)
+*.lic
+mosek/
