@@ -84,4 +84,4 @@ Each phase is saved to `results/<case>/phaseN.mat` together with its parameters,
 
 ## Licence
 
-To be added by the authors.
+This code is released under the MIT License. See [LICENSE](LICENSE).
